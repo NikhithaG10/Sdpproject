@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log Intake | Nutrient Harmony App</title>
+    <link rel="stylesheet" href="Nutri.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>📝 Log Your Daily Intake</h1>
+        <p class="tagline">Input dietary habits to receive personalized feedback.</p>
+        <nav class="main-nav">
+            <a href="Nutri.html">Home</a>
+            <a href="log_intake.html">Log Intake</a>
+            <a href="view_plan.html" class="active">View Diet Plan</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+
+    <main class="content-container">
+        <section class="role-card">
+            <h2>Input Meal Details</h2>
+            
+            <form id="dietary-input-form">
+                <div class="form-group">
+                    <label for="food-item">Food Item Name:</label>
+                    <input type="text" id="food-item" placeholder="e.g., milk, apple, rice & dal" required aria-label="Food Item Name">
+                </div>
+                <div class="form-group">
+                    <label for="quantity">Quantity (Servings/Units):</label>
+                    <input type="number" id="quantity" value="1" min="0.1" step="0.1" required aria-label="Quantity">
+                </div>
+                <button type="submit" class="btn primary-btn large-btn" aria-label="Log Food Intake">Log Intake & Update Summary</button>
+            </form>
+            
+           <body style="background-image: url('nutri.jpg'); background-size: cover; background-repeat: no-repeat;">
+ 
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; SDP project. Designed for balanced childhood nutrition.</p>
+    </footer>
+
+    <script src="Nutri.js"></script>
+</body>
+</html>

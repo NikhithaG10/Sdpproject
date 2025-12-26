@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diet Plan | Nutrient Harmony App</title>
+    <link rel="stylesheet" href="Nutri.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>📄 Personalized Diet Plan</h1>
+        <p class="tagline">Receive dietary recommendations and timely interventions.</p>
+        <nav class="main-nav">
+            <a href="Nutri.html">Home</a>
+            <a href="log_intake.html">Log Intake</a>
+            <a href="view_plan.html" class="active">View Diet Plan</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+
+    <main class="content-container">
+        <section class="role-card">
+            <h2>Your Recommendations</h2>
+            <div id="recommendation-output" class="recommendation-box">
+                <p>Click the button below to generate a new plan based on your latest intake data.</p>
+                <p class="sub-text">Note: Recommendations are tailored to detect and correct potential nutrient deficits.</p>
+            </div>
+            
+<button onclick="generatePlan()" class="btn secondary-btn large-btn">
+    Generate Latest Diet Plan
+</button>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; SDP project. Designed for balanced childhood nutrition.</p>
+    </footer>
+
+    <script src="Nutri.js"></script> 
+</body>
+</html>

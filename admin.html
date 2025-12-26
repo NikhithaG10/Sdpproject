@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal | Nutrient Harmony App</title>
+    <link rel="stylesheet" href="Nutri.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>🔑 Admin Portal</h1>
+        <p class="tagline">Manage nutritional data and user health profiles.</p>
+        <nav class="main-nav">
+            <a href="Nutri.html">Home</a>
+            <a href="log_intake.html">Log Intake</a>
+            <a href="view_plan.html">View Diet Plan</a>
+            <a href="admin.html" class="active">Admin</a>
+        </nav>
+    </header>
+
+    <main class="content-container">
+        <section id="admin-panel" class="role-card admin-role">
+            <h2>Management Tools</h2>
+            <p class="section-description">These tools allow the administrator to manage nutritional data, update dietary recommendations, and track user health data.</p>
+            
+           <div class="admin-controls">
+    <button class="btn admin-btn large-btn" onclick="goToFoodDB()">
+        🍎 Manage Food Database
+    </button>
+
+    <button class="btn admin-btn large-btn" onclick="goToLogic()">
+        ⚙️ Update Recommendation Logic
+    </button>
+
+    <button class="btn admin-btn large-btn" onclick="goToReports()">
+        📊 View User Health Reports
+    </button>
+</div>
+
+            <aside class="note-box">
+                <p>Note: Admin functionality requires secure server-side implementation and is mocked here.</p>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; SDP project. Designed for balanced childhood nutrition.</p>
+    </footer>
+
+    <script src="Nutri.js"></script>
+</body>
+</html>
